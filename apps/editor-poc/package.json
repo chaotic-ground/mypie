@@ -11,18 +11,18 @@
     "tauri": "tauri"
   },
   "devDependencies": {
-    "@iconify-json/lucide": "^1.2.113",
-    "@pandacss/dev": "^1.11.4",
-    "@pandacss/preset-base": "^1.11.4",
-    "@sveltejs/vite-plugin-svelte": "^7.1.2",
+    "@iconify-json/lucide": "^1.2.163",
+    "@pandacss/dev": "^2.6.0",
+    "@pandacss/preset-base": "^2.6.0",
+    "@sveltejs/vite-plugin-svelte": "^7.3.2",
     "@tauri-apps/cli": "^2.11.4",
-    "svelte": "^5.56.3",
-    "typescript": "^5.9.0",
-    "unplugin-icons": "^23.0.1",
-    "vite": "^8.0.16"
+    "svelte": "^5.59.2",
+    "typescript": "^7.0.2",
+    "unplugin-icons": "^24.0.0",
+    "vite": "^8.4.0"
   },
   "dependencies": {
     "@tauri-apps/api": "^2.11.1",
-    "es-hangul": "^2.3.8"
+    "es-hangul": "^2.4.0"
   }
 }
